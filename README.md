@@ -5,7 +5,7 @@
     python main.py mars_data.csv --threshold 0.9 --horizon 7
     pytest
 
-**sample_data.csv is made-up data for testing.** Do not present it as NASA data.
+**sample_data.csv is made-up data for testing.** 
 
 ## Example dashboard
 
