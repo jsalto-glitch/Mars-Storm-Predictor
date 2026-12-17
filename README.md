@@ -21,3 +21,6 @@ water ice retrievals", https://data.mendeley.com/datasets/jb26sh4j57/1 (CC BY 4.
     python convert_tirs.py <downloaded file>
 
 Its optical depth is total aerosol (dust plus water ice clouds).
+
+## Watch video for live demo
+https://youtu.be/alo3kbGOSA8
