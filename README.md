@@ -66,3 +66,6 @@ Notebook: open `main.ipynb` in VS Code, select the kernel above, then choose **R
 - Jennifer Salto: data loading, validation and error handling
 - Reza Jangi: classes and forecasting logic
 - Bilal Anwar: chart, report output and integration
+
+## Watch video for live demo
+https://youtu.be/alo3kbGOSA8
